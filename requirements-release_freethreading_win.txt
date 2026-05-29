@@ -6,7 +6,7 @@ build
 cmake
 numpy==2.2.0
 parameterized
-protobuf==4.25.1
+protobuf==5.29.6
 pytest
 pytest-cov
 pytest-xdist
